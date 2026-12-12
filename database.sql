@@ -1,4 +1,4 @@
--- Proqram bunları özü yaradır (db.createdatabase). Bu fayl yalnız izah üçündür.
+
 create database rentcardb;
 go
 use rentcardb;
@@ -31,8 +31,3 @@ create table rentals (
     isreturned bit not null default 0
 );
 
--- nümunə join sorğusu
-select r.id, c.brand, c.model, cu.fullname, r.startdate, r.enddate, r.totalprice
-from rentals r
-join cars c on c.id = r.carid
-join customers cu on cu.id = r.customerid;
